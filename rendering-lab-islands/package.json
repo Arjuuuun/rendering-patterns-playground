@@ -1,0 +1,22 @@
+{
+  "name": "rendering-lab-islands",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^4.0.0",
+    "@nanostores/preact": "^1.0.0",
+    "@preact/signals": "^2.11.4",
+    "astro": "^5.0.0",
+    "nanostores": "^1.0.0",
+    "preact": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+body { margin: 0; background: #f7f2e9; color: #33251e; font-family: Arial, sans-serif; }
+main { max-width: 900px; margin: auto; padding: 32px; }
+.brand { font-size: 12px; letter-spacing: 0.15em; }
+.product { display: flex; flex-wrap: wrap; gap: 40px; margin: 32px 0; }
+.gallery { display: grid; place-items: center; width: 360px; height: 320px; background: #d8bca0; }
+.bag { padding: 60px 45px; background: #704736; color: #fff8ed; line-height: 1.5; letter-spacing: 0.1em; }
+.buy-box { padding: 20px 0; }
+button { padding: 12px 24px; border: 0; background: #493025; color: white; cursor: pointer; }
+article pre { padding: 16px; overflow: auto; background: #33251e; color: #f7f2e9; }
+.hljs-keyword, .hljs-built_in { color: #f5a97f; }
+.hljs-number, .hljs-string { color: #a6da95; }

@@ -1,0 +1,32 @@
+---
+import { HooksInvoice, SignalsInvoice, Diamond } from "../components/Invoices";
+// LESSON: Each invoice is a separate interactive Preact island.
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Invoice signals</title>
+    <style>
+      body { margin: 0; padding: 24px; background: #f7f2e9; color: #33251e; font-family: Arial, sans-serif; }
+      main { max-width: 1400px; margin: auto; }
+      .invoices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 32px; }
+      .invoice-rows { height: 480px; overflow: auto; border: 1px solid #d8bca0; }
+      table { border-collapse: collapse; width: 100%; }
+      th, td { padding: 5px; text-align: left; border-bottom: 1px solid #e3d7cb; }
+      th { position: sticky; top: 0; background: #f7f2e9; }
+      input { width: 75px; }
+      button { padding: 8px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>SMALL BATCH COFFEE</p>
+      <h1>Invoice editors</h1>
+      <p>Keystroke to paint is measured until the frame after the browser has had a paint opportunity.</p>
+      <div class="invoices"><HooksInvoice client:load /><SignalsInvoice client:load /></div>
+      <Diamond client:load />
+    </main>
+  </body>
+</html>
